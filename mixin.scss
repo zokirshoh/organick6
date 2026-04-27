@@ -1,0 +1,13 @@
+@mixin flex($align, $justify, $gap) {
+  display: flex;
+  align-items: $align;
+  justify-content: $justify;
+  gap: $gap;
+}
+@mixin font($weight, $size, $space, $color) {
+  font-weight: $weight;
+  font-size: $size;
+  line-height: 100%;
+  letter-spacing: $space;
+  color: $color;
+}

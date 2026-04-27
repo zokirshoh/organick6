@@ -1,0 +1,59 @@
+section {
+  height: 1850px;
+  .blog {
+    text-align: center;
+    padding-top: 200px;
+    span {
+      @include font(400, 36px, 0%, #7eb693);
+      font-family: "Yellowtail";
+    }
+    h3 {
+      @include font(800, 50px, 0%, #274c5b);
+    }
+  }
+  .container {
+    img {
+      margin-left: 387.5px;
+    }
+    .left-text {
+      position: relative;
+      right: 1070px;
+      margin-top: -810px;
+      text-align: right;
+      h5 {
+        @include font(500, 25px, 0%, #274c5b);
+      }
+      p {
+        @include font(400, 18px, 0%, #525c60);
+        font-family: "Open Sans";
+      }
+    }
+    .right-text {
+      position: absolute;
+      left: 1070px;
+      text-align: left;
+      margin-top: -580px;
+      img {
+        margin-left: -8px;
+      }
+      h5 {
+        @include font(500, 25px, 0%, #274c5b);
+      }
+      p {
+        @include font(400, 18px, 0%, #525c60);
+        font-family: "Open Sans";
+      }
+    }
+  }
+  button {
+    padding: 28px 36px;
+    @include font(700, 20px, 0%, #274c5b);
+    border: 2px solid #335b6b;
+    background-color: #F9F8F8;
+    border-radius: 16px;
+    border-width: 2px;
+    position: relative;
+    left: 645px;
+    top: 230px;
+  }
+}

@@ -1,0 +1,13 @@
+header {
+  background-image: url("/images/banner.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 1515px;
+  height: 450px;
+  h2{
+    @include font(800, 70px, 0%, #274C5B);
+    padding-top: 183px;
+    margin-left: 630px;
+  }
+}

@@ -1,0 +1,12 @@
+nav {
+  padding: 69px 162px;
+  .container {
+    .logo {
+      @include flex(center, space-between, 8px);
+    }
+  }
+  a {
+    text-decoration: none;
+    @include font(700, 20px, 0%, #274c5b);
+  }
+}
